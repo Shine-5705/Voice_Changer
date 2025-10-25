@@ -1,0 +1,12 @@
+pydub==0.25.1
+librosa==0.10.1
+soundfile==0.12.1
+numpy==1.24.3
+scipy==1.11.1
+python-speech-features==0.6
+parselmouth==0.4.3
+crepe==0.0.12
+tensorflow==2.13.0
+pyaudio==0.2.11
+matplotlib==3.7.2
+praat-parselmouth==0.4.3
